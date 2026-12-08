@@ -151,3 +151,7 @@ JUnit XML 位于 `cloudxmusic-client-26.3/build/test-results/test/`，HTML 报�
 原作者与贡献者：**Lzasn**（客户端、网易云音源与解码）、**xWtree**（早期界面与宣传）、**xiaota888**（QQ 音源、聚合架构与逐字歌词等）。保留既有作者信息与第三方来源声明。
 
 原创代码采用 [GNU GPL-3.0-only](LICENSE)。解码、二维码、世界歌词和字体等第三方组件分别遵循各自许可。完整来源、固定版本和随包声明见 [THIRD\_PARTY\_NOTICES.md](THIRD_PARTY_NOTICES.md)；第三方许可证、NOTICE 和规定提供的源码归档随发行包保留。
+
+## CloudXmc 项目导航
+
+[组织首页](https://github.com/CloudXmc) · [来源与整理记录](docs/organization/MIGRATION.md) · [贡献说明](docs/organization/CONTRIBUTING.zh-CN.md)
