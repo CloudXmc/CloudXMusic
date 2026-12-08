@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime data
+run/
+config/
+logs/
+*.log
+
+# Local development notes and generated previews
+.workbuddy/
+outputs/
+$null
+*.tmp
+
+# 参考实现项目（DangoMusic），非本仓库代码
+DangoMusic-main/
+
+# Obsolete bundled Modern UI / config-port jars
+libs/nested/
+
+# 本地备份（含大体积 jar，不入库）
+backups/
+
+err.txt
